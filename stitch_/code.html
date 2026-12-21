@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="ko" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>악당게르망 떡볶이 — 브랜드 &amp; 메뉴 안내</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'flame-accent': '#F66018',
+        'charcoal-ink': '#100E0C',
+        'light-primary': '#AE2622',
+        'light-on-primary': '#FFEFED',
+        'light-primary-container': '#FF766A',
+        'light-on-primary-container': '#4F0003',
+        'light-secondary': '#A23800',
+        'light-on-secondary': '#FFEFEB',
+        'light-secondary-container': '#FFC5AF',
+        'light-on-secondary-container': '#802B00',
+        'light-tertiary': '#7841A5',
+        'light-on-tertiary': '#FCEEFF',
+        'light-tertiary-container': '#D299FF',
+        'light-on-tertiary-container': '#4A0B76',
+        'light-error': '#B41340',
+        'light-on-error': '#FFEFEF',
+        'light-error-container': '#F74B6D',
+        'light-on-error-container': '#510017',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#322E2C',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DCD3CE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F9F9',
+        'light-surface-container': '#EFE6E2',
+        'light-surface-container-high': '#E9E1DC',
+        'light-surface-container-highest': '#E4DBD6',
+        'light-on-surface': '#322E2C',
+        'light-surface-variant': '#E4DBD6',
+        'light-on-surface-variant': '#5F5B58',
+        'light-outline': '#7B7673',
+        'light-outline-variant': '#B2ACA8',
+        'light-inverse-surface': '#100E0C',
+        'light-inverse-on-surface': '#A29C98',
+        'light-inverse-primary': '#FC5E52',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FF8E82',
+        'dark-on-primary': '#650005',
+        'dark-primary-container': '#FF766A',
+        'dark-on-primary-container': '#4F0003',
+        'dark-secondary': '#FF7438',
+        'dark-on-secondary': '#3F1100',
+        'dark-secondary-container': '#A73A00',
+        'dark-on-secondary-container': '#FFF6F3',
+        'dark-tertiary': '#D7A4FF',
+        'dark-on-tertiary': '#50167D',
+        'dark-tertiary-container': '#CD92FC',
+        'dark-on-tertiary-container': '#450372',
+        'dark-error': '#FF6E84',
+        'dark-on-error': '#490013',
+        'dark-error-container': '#A70138',
+        'dark-on-error-container': '#FFB2B9',
+        'dark-background': '#100E0C',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#100E0C',
+        'dark-surface-dim': '#100E0C',
+        'dark-surface-bright': '#302B28',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#161311',
+        'dark-surface-container': '#1C1917',
+        'dark-surface-container-high': '#231F1C',
+        'dark-surface-container-highest': '#292522',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#292522',
+        'dark-on-surface-variant': '#B0AAA6',
+        'dark-outline': '#7A7471',
+        'dark-outline-variant': '#4B4745',
+        'dark-inverse-surface': '#FFF8F5',
+        'dark-inverse-on-surface': '#595451',
+        'dark-inverse-primary': '#B32A25',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Black Han Sans"', 'sans-serif'],
+        'headline': ['"Black Han Sans"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <img src="images/image_1.png" alt="악당게르망 떡볶이 공식 로고" class="w-11 h-11 rounded-full object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface tracking-tight">
+          악당게르망 떡볶이
+        </span>
+      </a>
+
+      <nav aria-label="주요 메뉴" class="hidden md:flex items-center gap-8">
+        <a href="#brand" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          브랜드 소개
+        </a>
+        <a href="#menu" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          대표 메뉴
+        </a>
+        <a href="#store" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          매장 안내
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#store" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-lg">매장 위치 확인</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-page-margin py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="flex items-center gap-2 w-fit">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-sm">홍대 본점 · 매일 11:30 오픈</span>
+            </span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            한 번 맛보면 못 빠져나오는 악당의 불맛
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            매일 아침 갓 뽑은 쫄깃한 밀떡에 72시간 숙성한 비법 고추장 양념을 더했습니다.
+            순한 맛부터 혀끝을 때리는 불지옥까지, 악당게르망만의 중독적인 한 그릇을 만나보세요.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#menu" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+              <span data-design-text-token="label-lg">대표 메뉴 보기</span>
+            </a>
+
+            <a href="#store" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-lg">오시는 길 안내</span>
+            </a>
+          </div>
+
+          <dl class="grid grid-cols-3 gap-6 pt-6 border-t border-light-outline-variant">
+            <div class="flex flex-col gap-1">
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">비법 양념 숙성</dt>
+              <dd data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface tabular-nums">72시간</dd>
+            </div>
+            <div class="flex flex-col gap-1">
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">맞춤 맵기 단계</dt>
+              <dd data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface tabular-nums">1 ~ 4단계</dd>
+            </div>
+            <div class="flex flex-col gap-1">
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">홍대입구역 9번출구</dt>
+              <dd data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface tabular-nums">도보 4분</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Brand Mascot & Logo Showcase -->
+        <div class="lg:col-span-5">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-8 flex flex-col items-center gap-4">
+            <img src="images/image_1.png" alt="악당게르망 떡볶이 공식 마스코트와 브랜드 로고" class="w-full max-w-sm h-auto object-contain">
+            <div class="w-full pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">
+                공식 마스코트 · 게르망 셰프
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">
+                SINCE 2024
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story & Spice Guide -->
+    <section id="brand" class="bg-light-surface-container-low border-y border-light-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              타협 없는 재료, 중독되는 불맛의 비밀
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              악당게르망 떡볶이는 흉내 낼 수 없는 깊은 감칠맛을 위해 매일 세 가지 원칙을 지킵니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-3">
+            <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">skillet</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              72시간 저온 숙성 양념장
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              국내산 청양고춧가루와 천연 과일 배즙을 배합해 72시간 숙성시켜 텁텁함 없이 깔끔하게 매운맛을 냅니다.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-3">
+            <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bakery_dining</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              당일 생산 생밀떡 사용
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              매일 새벽 도정한 밀떡만 사용해 마지막 한 점까지 탱글탱글한 식감과 양념 배임을 유지합니다.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-3">
+            <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">whatshot</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+              4단계 맞춤 맵기 조절
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              맵찔이를 위한 순한 맛부터 매운맛 마니아를 위한 불지옥까지, 취향에 딱 맞는 단계를 선택할 수 있습니다.
+            </p>
+          </article>
+        </div>
+
+        <!-- Spice Level Strip -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              게르망 맵기 단계 가이드
+            </h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              모든 떡볶이 메뉴 주문 시 선택 가능
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">1단계 · 순한 악당</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">달콤하고 부드러운 기본 맛</p>
+            </div>
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">2단계 · 보통 악당</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">가장 인기 있는 칼칼한 정석</p>
+            </div>
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">3단계 · 매운 악당</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">스트레스 풀리는 강렬한 매운맛</p>
+            </div>
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">4단계 · 불지옥 악당</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">도전자들을 위한 극강의 불맛</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Menu Section -->
+    <section id="menu" class="max-w-7xl mx-auto px-page-margin py-16 flex flex-col gap-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            악당게르망 대표 메뉴
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            카테고리를 눌러 시그니처 떡볶이부터 바삭한 수제 튀김, 실속 세트까지 확인해 보세요.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tabs Component -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-8">
+        <div role="tablist" aria-label="메뉴 카테고리" class="inline-flex flex-wrap items-center gap-2 p-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant w-fit">
+          <button role="tab" id="tab-tteokbokki" aria-selected="true" aria-controls="panel-tteokbokki" tabindex="0" class="px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">시그니처 떡볶이</span>
+          </button>
+          <button role="tab" id="tab-sides" aria-selected="false" aria-controls="panel-sides" tabindex="-1" class="px-5 py-2.5 rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:text-light-on-surface hover:bg-light-surface-container">
+            <span data-design-text-token="label-lg">바삭 튀김·사이드</span>
+          </button>
+          <button role="tab" id="tab-sets" aria-selected="false" aria-controls="panel-sets" tabindex="-1" class="px-5 py-2.5 rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:text-light-on-surface hover:bg-light-surface-container">
+            <span data-design-text-token="label-lg">악당 세트</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Signature Tteokbokki -->
+        <div role="tabpanel" id="panel-tteokbokki" aria-labelledby="tab-tteokbokki" tabindex="0">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <img src="images/image_2.png" alt="악당 오리지널 떡볶이" class="w-full h-56 object-cover">
+              <div class="p-6 flex flex-col gap-3 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                    <span data-design-text-token="label-sm">BEST 대표</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">8,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  악당 오리지널 떡볶이
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  72시간 숙성 고추장 양념에 쫄깃한 밀떡, 두툼한 부산 어묵, 삶은 계란이 어우러진 시그니처 메뉴입니다.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <img src="images/image_3.png" alt="치즈폭탄 로제 떡볶이" class="w-full h-56 object-cover">
+              <div class="p-6 flex flex-col gap-3 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">인기 · 1~2단계 추천</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">11,000원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  치즈폭탄 로제 떡볶이
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  진한 크림 로제 소스에 비엔나 소시지, 베이컨, 100% 자연산 모짜렐라 치즈를 듬뿍 올렸습니다.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <img src="images/image_4.png" alt="불향 마라 악당 떡볶이" class="w-full h-56 object-cover">
+              <div class="p-6 flex flex-col gap-3 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">얼얼한 매운맛</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">12,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  불향 마라 악당 떡볶이
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  알싸한 마라 풍미에 중국당면, 분모자, 바삭한 유부피와 청경채를 가득 담은 별미 떡볶이입니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 2: Crispy Sides -->
+        <div role="tabpanel" id="panel-sides" aria-labelledby="tab-sides" tabindex="0" hidden>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <img src="images/image_5.png" alt="수제 모둠 튀김" class="w-full h-56 object-cover">
+              <div class="p-6 flex flex-col gap-3 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                    <span data-design-text-token="label-sm">인기 사이드</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">6,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  바삭 수제 모둠 튀김 (6종)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  주문 즉시 깨끗한 기름에 튀겨내는 김말이, 오징어, 고구마, 새우, 야채튀김 구성입니다.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">단품 추가</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">4,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  게르망 찰순대 (내장 선택)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  잡내 없이 쫄깃한 찰순대를 떡볶이 국물에 푹 찍어 먹기 좋게 썰어드립니다.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">국물 메뉴</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">4,000원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  진한 멸치다시 어묵탕 (3꼬치)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  매운맛을 부드럽게 달래주는 시원하고 깊은 무·다시마 육수의 어묵탕입니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3: Sets -->
+        <div role="tabpanel" id="panel-sets" aria-labelledby="tab-sets" tabindex="0" hidden>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                    <span data-design-text-token="label-sm">2인 추천</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">17,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  악당 듀오 세트 (떡·튀·순)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  악당 오리지널 떡볶이 + 바삭 수제 모둠 튀김 + 게르망 찰순대 + 쿨피스 1개 구성으로 2인이 배부르게 즐기는 기본 세트입니다.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span data-design-text-token="label-sm">3~4인 파티</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">29,500원</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  게르망 풀코스 패밀리 세트
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  떡볶이 2종 선택(오리지널/로제/마라) + 모둠 튀김 대자 + 찰순대 + 어묵탕 + 주먹밥 + 음료 2캔이 포함됩니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Info & Location Section -->
+    <section id="store" class="bg-light-surface-container-low border-t border-light-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-10">
+        <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            홍대 본점 매장 안내
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            따뜻한 홀 식사부터 빠른 포장 픽업까지, 언제든 편하게 방문해 주세요.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-6">
+            <img src="images/image_6.png" alt="악당게르망 떡볶이 홍대 본점 매장 내부" class="w-full h-full min-h-72 max-h-96 object-cover rounded-lg border border-light-outline-variant">
+          </div>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 flex flex-col justify-between gap-6 p-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+            <div class="flex flex-col gap-5">
+              <header class="flex items-center justify-between gap-4 pb-4 border-b border-light-outline-variant">
+                <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">
+                  악당게르망 떡볶이 홍대 본점
+                </h3>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">연중무휴</span>
+                </span>
+              </header>
+
+              <dl class="flex flex-col gap-4">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">매장 주소</dt>
+                    <dd id="store-address" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface">
+                      서울특별시 마포구 와우산로 21길 18, 1층
+                    </dd>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col gap-0.5">
+                    <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">영업 시간</dt>
+                    <dd data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">
+                      매일 11:30 - 23:00 (라스트오더 22:30)
+                    </dd>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">call</span>
+                  <div class="flex flex-col gap-0.5">
+                    <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">매장 문의</dt>
+                    <dd data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">
+                      02-334-8910
+                    </dd>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">storefront</span>
+                  <div class="flex flex-col gap-0.5">
+                    <dt data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">이용 안내</dt>
+                    <dd data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                      홀 식사(24석) · 방문 포장 · 배달 앱 주문 가능
+                    </dd>
+                  </div>
+                </div>
+              </dl>
+            </div>
+
+            <footer class="flex flex-wrap items-center gap-3 pt-2">
+              <button id="copy-address-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="copy-address-label" data-design-text-token="label-lg">매장 주소 복사하기</span>
+              </button>
+
+              <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg">메뉴 다시 보기</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-12">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">
+          악당게르망 떡볶이
+        </span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface">
+          서울특별시 마포구 와우산로 21길 18, 1층 · 매일 11:30 - 23:00 · 02-334-8910
+        </p>
+      </div>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface">
+        © 2026 악당게르망 떡볶이. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('[role="tab"]');
+      var panels = document.querySelectorAll('[role="tabpanel"]');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+
+          tabs.forEach(function (t) {
+            var isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            t.setAttribute('tabindex', isSelected ? '0' : '-1');
+            if (isSelected) {
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+              t.classList.remove('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container');
+            }
+          });
+
+          panels.forEach(function (panel) {
+            if (panel.id === targetId) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      var copyBtn = document.getElementById('copy-address-btn');
+      var copyLabel = document.getElementById('copy-address-label');
+      var addressEl = document.getElementById('store-address');
+      if (copyBtn && copyLabel && addressEl) {
+        copyBtn.addEventListener('click', function () {
+          var text = addressEl.textContent.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(function () {});
+          }
+          copyLabel.textContent = '주소가 복사되었습니다';
+          setTimeout(function () {
+            copyLabel.textContent = '매장 주소 복사하기';
+          }, 2000);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
